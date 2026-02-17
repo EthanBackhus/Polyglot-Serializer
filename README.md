@@ -2,7 +2,7 @@
 
 A generic storage system demonstrating Rust's trait system, generics, and PhantomData by implementing serialization/deserialization across multiple formats (Borsh, Wincode, and JSON).
 
-## 🎯 Learning Objectives
+## Learning Objectives
 
 This project demonstrates:
 - **Generic Traits**: Creating traits that work across multiple types
@@ -12,7 +12,7 @@ This project demonstrates:
 - **Error Handling**: Using `Result` types for robust error management
 - **Rust Module System**: Organizing code into logical modules
 
-## 🏗️ Architecture
+## Architecture
 ```
 ┌─────────────────────────────────────────────────────────────┐
 │                     Storage<T, S>                           │
@@ -40,7 +40,7 @@ This project demonstrates:
         └──────────────────┘  └──────────────────┘
 ```
 
-## 📦 Features
+## Features
 
 - **Three Serialization Formats**:
   - **Borsh**: Deterministic binary serialization (blockchain-focused)
@@ -51,7 +51,7 @@ This project demonstrates:
 
 - **Flexible Design**: Easy to add new serialization formats by implementing the `Serializer` trait
 
-## 🚀 Usage
+## Usage
 ```rust
 use crate::storage::Storage;
 use crate::serializer::{BorshSerializer, JsonSerializer, WincodeSerializer};
@@ -91,7 +91,7 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
 }
 ```
 
-## 🧪 Testing
+## Testing
 
 Run the test suite:
 ```bash
@@ -108,7 +108,7 @@ Run a specific test:
 cargo test test_borsh_serialization
 ```
 
-## 📁 Project Structure
+## Project Structure
 ```
 polyglot-serializer/
 ├── Cargo.toml
@@ -120,7 +120,7 @@ polyglot-serializer/
     └── person.rs        # Data struct we're serializing
 ```
 
-## 🔧 Dependencies
+## Dependencies
 ```toml
 [dependencies]
 borsh = { version = "1.0", features = ["derive"] }
@@ -129,7 +129,7 @@ serde_json = "1.0"
 wincode = { version = "0.4.2", features = ["derive"] }
 ```
 
-## 💡 Key Concepts Explained
+## Key Concepts Explained
 
 ### PhantomData
 ```rust
